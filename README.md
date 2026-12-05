@@ -10,7 +10,7 @@
 > **A comprehensive, non-commercial macOS Menu Bar utility for real-time system telemetry (CPU, GPU, RAM, internal/external SSD SMART, Network & Wi-Fi) and fail-safe SMC fan control — featuring modular graphical Menu Bar widgets, hardware safety watchdogs, frozen process termination, 17 languages (Auto macOS + manual override), and SHA-256 verified GitHub Releases updates.**  
 > **Author:** Serhii Makarenko (Сергій Макаренко)  
 > **Development Approach:** AI-assisted / vibe-coding development with manual refinement, real-hardware testing, and tuning by the author.  
-> **Project Status:** Personal non-commercial software distributed completely free of charge (Freeware). No commercial purpose, no paid services, and no donations accepted.
+> **Project Status:** Personal non-commercial software distributed completely free of charge (Freeware). No commercial purpose, no paid services.
 
 ### Screenshots
 
@@ -84,7 +84,7 @@
 ### 4. License & Non-Commercial Status
 
 Distributed under the non-commercial copyright terms in [LICENSE.md](./LICENSE.md).  
-This is a personal non-commercial project by **Serhii Makarenko**, provided completely free of charge — with no paid features, subscriptions, or donations.
+This is a personal non-commercial project by **Serhii Makarenko**, provided completely free of charge — with no paid features, subscriptions.
 
 ---
 ---
@@ -95,7 +95,7 @@ This is a personal non-commercial project by **Serhii Makarenko**, provided comp
 > **Комплексна некомерційна утиліта для macOS Menu Bar, що об'єднує системний моніторинг у реальному часі (CPU, GPU, RAM, SMART внутрішніх і зовнішніх SSD, мережа та Wi-Fi) і безпечне керування охолодженням SMC — з модульними графічними віджетами, апаратними запобіжниками, керуванням завислими процесами, 17 мовами інтерфейсу (Авто macOS + ручний вибір) та оновлювачем через GitHub Releases із перевіркою SHA-256.**  
 > **Автор:** Сергій Макаренко (Serhii Makarenko)  
 > **Формат розробки:** AI-assisted / vibe-coding розробка з ручним доопрацюванням, тестуванням на реальному залізі Mac та тонким налаштуванням автором.  
-> **Статус проєкту:** Особиста некомерційна розробка, що розповсюджується абсолютно безоплатно (Freeware). Без комерційної мети, платних послуг чи будь-яких донатів.
+> **Статус проєкту:** Особиста некомерційна розробка, що розповсюджується абсолютно безоплатно (Freeware). Без комерційної мети, платних послуг.
 
 ### Скріншоти інтерфейсу
 
@@ -169,5 +169,5 @@ This is a personal non-commercial project by **Serhii Makarenko**, provided comp
 ### 4. Ліцензія та некомерційний статус
 
 Проєкт розповсюджується за умовами некомерційної авторської ліцензії ([LICENSE.md](./LICENSE.md)).  
-Це особиста некомерційна розробка **Сергія Макаренка**, що надається абсолютно безоплатно — без платних функцій, підписок чи донатів.
+Це особиста некомерційна розробка **Сергія Макаренка**, що надається абсолютно безоплатно — без платних функцій, підписок.
 
